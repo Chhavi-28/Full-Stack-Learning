@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Job Application</h1>
+    <form>
+        <label for="name">Name</label>
+        <br>
+        <input type="text" id="name" name="name" >
+        <br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email" >
+        <br>
+        <label for="phone">Phone:</label>
+        <br>
+        <input type="tel" id="phone" name="phone" >
+        <br>
+        <input type="file" name="File" id="file" placeholder="Choose  your file">
+        <label for="file"></label>
+        <br>
+        <label for="yearsofexp">Years of Experience:</label>
+        <br>
+        <input type="number" id="yearsofexp" name="yearsofexp" min="0" max="50" >
+        <br>
+        <fieldset>
+            <legend>SKills</legend>
+            <input type="checkbox" id="HTML" name="html" >
+            
+            <label for="HTML">HTML</label>
+            
+            <input type="checkbox" id="Css" name="Css" >
+           
+            <label for="Css">Css</label>
+            
+            <input type="checkbox" id="Js" name="Js" >
+            
+            <label for="Js">Js</label>
+        </fieldset>
+        <label for="Education">Higher Education:</label>
+        <br>
+        <select name="Education" id="Education">
+            <option value="HighSchool">HighSchool</option>
+            <option value="Graduate">Graduate</option>
+            <option value="Undergraduate">Undergraduate</option>
+            <option value="Others">Others</option>
+            
+        </select>
+        <br>
+        <fieldset>
+            <legend>Availability:</legend>
+            <br>
+        <input type="radio" id="Full time" name="Full time" >
+        <br>
+        <label for="Full time">Full time</label>
+        <br>
+        <input type="radio" id="Half time" name="Half time" >
+        <br>
+        <label for="Half time">Half time</label>
+        </fieldset>
+        
+        <br>
+        <label for="comments">Additional Comments</label>
+        <br>
+        <textarea name="Comments" id="comments" cols="20" rows="10" placeholder="Enter your comments"></textarea>
+        <button>Submit Application</button>
+    </form>
+</body>
+</html>
